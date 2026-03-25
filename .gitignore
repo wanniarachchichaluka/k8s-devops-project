@@ -1,0 +1,16 @@
+# Kubernetes sensitive / local files
+*.log
+
+# Ignore kubeconfig 
+kubeconfig
+*.kubeconfig
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules 
+node_modules/
+
+# Environment files 
+.env

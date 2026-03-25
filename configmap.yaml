@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+data:
+  TEST_MESSAGE: "K8s backend working"
+  MONGO_URI: "mongodb://mongo-service:27017/backenddb"
